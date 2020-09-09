@@ -4,7 +4,7 @@ Welcome to the hello-world wiki!
 Just another place to dump some of my bookmarks.
 
 ## in-progress
- - https://github.com/
+ - [study time GitHub project](https://github.com/orgs/rhanak1987-sandbox/projects/1)
 
 ## finished
  - [2020-nive-ut](https://ujratervezes.nive.hu/) | see-also: https://home.nexiuslearning.com/
