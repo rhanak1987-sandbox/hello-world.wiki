@@ -1,5 +1,5 @@
 # Why?
-Dump obsolete GitHub profile descriptions
+Dump obsolete [GitHub profile descriptions](https://github.com/rhanak1987)
 
 ## 2020-09-09
 
