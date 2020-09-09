@@ -7,7 +7,9 @@ Just another place to dump some of my bookmarks.
  - [study time GitHub project](https://github.com/orgs/rhanak1987-sandbox/projects/1)
 
 ## finished
- - [2020-nive-ut](https://ujratervezes.nive.hu/) | see-also: https://home.nexiuslearning.com/
+ - [2020-nive-ut](https://ujratervezes.nive.hu/)
+   - https://home.nexiuslearning.com/
+   - [Linkek, fogalmak (Sprint 11 végéig)](https://drive.google.com/file/d/1Y2Mf4aaD2AmHiU3ZXsZYO_x7WEUgjyxW/view?usp=sharing)
 
 ## consider
  - https://hacktoberfest.digitalocean.com/
