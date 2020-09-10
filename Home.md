@@ -12,6 +12,7 @@ Just another place to dump some of my bookmarks.
    - [Linkek, fogalmak (Sprint 11 végéig)](https://drive.google.com/file/d/1Y2Mf4aaD2AmHiU3ZXsZYO_x7WEUgjyxW/view?usp=sharing)
 
 ## consider
+ - https://www.kaggle.com/learn/overview
  - https://hacktoberfest.digitalocean.com/
 
 ## browse
