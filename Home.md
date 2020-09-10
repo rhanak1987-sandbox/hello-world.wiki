@@ -14,6 +14,7 @@ Just another place to dump some of my bookmarks.
 ## consider
  - https://www.kaggle.com/learn/overview
  - https://hacktoberfest.digitalocean.com/
+ - https://www.coursera.org/learn/learning-how-to-learn
 
 ## browse
  - https://commits.top/hungary.html
