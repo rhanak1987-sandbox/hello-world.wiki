@@ -42,7 +42,11 @@ If you want to embed images, this is how you do it (okay, I've mixed it with tab
 First Header | Second Header
 ------------ | -------------
 Content from cell 1 | Content from cell 2
+r2 c1 | r2 c2
 ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png) | ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+r4 c1 | r4 c2
+r5 c1 | r5 c2
+r6 c1 | r6 c2
 
 If you'd like to quote someone, use the > character before the line:
 
