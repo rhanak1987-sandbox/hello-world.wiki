@@ -5,6 +5,7 @@ Just another place to dump some of my bookmarks.
 
 ## in-progress
  - [study time - GitHub project](https://github.com/orgs/rhanak1987-sandbox/projects/1)
+ - [try-vs-code - GitHub project](https://github.com/rhanak1987-sandbox/try-study-2020-nive-ut/projects/1)
 
 ## finished
  - [2020-nive-ut](https://ujratervezes.nive.hu/)
