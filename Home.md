@@ -7,4 +7,4 @@ Quick access to ongoing projects and general information
 * https://www.linkedin.com/in/rhanak1987/
 
 ## Quick links
-* [try-vs-code - GitHub project](https://github.com/rhanak1987-sandbox/try-study-2020-nive-ut/projects/1)
+* [study time - GitHub project](https://github.com/orgs/rhanak1987-sandbox/projects/1)
