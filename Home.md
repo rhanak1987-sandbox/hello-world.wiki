@@ -7,7 +7,7 @@ Welcome to the hello-world wiki!
 * https://www.linkedin.com/in/rhanak1987/
 
 ## Quick links
-* [study time - GitHub project](https://github.com/orgs/rhanak1987-sandbox/projects/1)
+* https://rhanak1987.github.io/index.html
 
 # About this wiki page
 
